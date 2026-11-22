@@ -1,0 +1,29 @@
+{
+  "date": "2026-11-22",
+  "iso_week": "2026-W47",
+  "weekday": "Sunday",
+  "timezone": "Asia/Taipei",
+  "question_version": 1,
+  "resolution_version": 1,
+  "answer": "yes",
+  "horizon_end": "2027-05-23",
+  "prior_date": "2026-11-08",
+  "prior_answer": null,
+  "flip_evidence": [],
+  "yes_basis": [
+    {
+      "source_id": "valuation.ndx_drawdown",
+      "claim": "NASDAQ-100 已距 52 週高點回撤 15.08%，只差約 11.69% 即達 R1 門檻，跌勢在 11 月加速。"
+    },
+    {
+      "source_id": "monetary.fedwatch",
+      "claim": "Fed 在通膨回升下準備 12 月升息（期貨隱含逾 90%），股市修正得不到政策緩衝。"
+    },
+    {
+      "source_id": "valuation.ai_credit_schism",
+      "claim": "CoreWeave 債券仍處 1,000 bps 以上的困境定價，信用端已把 neocloud 與 hyperscaler 分開定價，R3 與 R1 互相強化。"
+    }
+  ],
+  "r1_drawdown_pct": 15.08,
+  "resolution": null
+}
