@@ -1,0 +1,29 @@
+{
+  "date": "2026-11-29",
+  "iso_week": "2026-W48",
+  "weekday": "Sunday",
+  "timezone": "Asia/Taipei",
+  "question_version": 1,
+  "resolution_version": 1,
+  "answer": "yes",
+  "horizon_end": "2027-05-30",
+  "prior_date": "2026-11-22",
+  "prior_answer": "yes",
+  "flip_evidence": [],
+  "yes_basis": [
+    {
+      "source_id": "valuation.ndx_drawdown",
+      "claim": "NASDAQ-100 2026-11-20 收盤已較 52 週高點低 19.84%，反彈後仍距高點回撤 14.41%，再跌約 12.38% 即達 R1 門檻。"
+    },
+    {
+      "source_id": "monetary.fedwatch",
+      "claim": "12/08–09 FOMC 升息定價約 97–100%，Fed 在股市修正中收緊而非緩衝，修正缺乏政策下檔支撐。"
+    },
+    {
+      "source_id": "valuation.ai_credit_schism",
+      "claim": "CoreWeave（總債務約 $47.5bn）無擔保債 2026-11-24 創發行以來新低、殖利率約 18%，neocloud 信用已處困境定價，R3 與 R1 互相強化。"
+    }
+  ],
+  "r1_drawdown_pct": 14.41,
+  "resolution": null
+}
